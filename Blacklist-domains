@@ -1,3 +1,7 @@
+*.vercel-react-kit.surge.sh
+*.relay-sync-oxc.surge.sh
+*.mcp-server-pro.surge.sh
+*.shadcn-tokens-ui.surge.sh
 *.test.locc
 *.myvivenda.com
 *.admin.procastia.sbs
