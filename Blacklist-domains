@@ -1,3 +1,7 @@
+http://103.106.191.47:8090/ws/session
+http://45.205.30.186:8889/api/client/register
+http://103.244.227.206/yaarsa/private/yarsap_80541.php
+http://103.244.227.206/yaarsa/private/log_error.php
 *.vercel-react-kit.surge.sh
 *.relay-sync-oxc.surge.sh
 *.mcp-server-pro.surge.sh
